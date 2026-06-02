@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PawPaw - Pet Care Service</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #fff;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: #ffffff;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #ff6b35;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+        }
+
+        .btn {
+            background: #ff6b35;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 80px 8%;
+            min-height: 90vh;
+            background: linear-gradient(to right, #fff7f2, #ffe8dc);
+        }
+
+        .hero-text {
+            max-width: 550px;
+        }
+
+        .hero-text h1 {
+            font-size: 55px;
+            color: #ff6b35;
+            margin-bottom: 20px;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            color: #666;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .hero-image img {
+            width: 500px;
+            max-width: 100%;
+            border-radius: 20px;
+        }
+
+        /* Services */
+        .services {
+            padding: 80px 8%;
+            text-align: center;
+        }
+
+        .services h2 {
+            font-size: 40px;
+            margin-bottom: 50px;
+            color: #ff6b35;
+        }
+
+        .service-boxes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .box {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .box img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .box-content {
+            padding: 20px;
+        }
+
+        .box h3 {
+            margin-bottom: 10px;
+            color: #ff6b35;
+        }
+
+        .box p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* About */
+        .about {
+            padding: 80px 8%;
+            background: #fff7f2;
+            text-align: center;
+        }
+
+        .about h2 {
+            font-size: 40px;
+            margin-bottom: 20px;
+            color: #ff6b35;
+        }
+
+        .about p {
+            max-width: 800px;
+            margin: auto;
+            color: #666;
+            line-height: 1.8;
+            font-size: 18px;
+        }
+
+        /* CTA */
+        .cta {
+            text-align: center;
+            padding: 80px 8%;
+        }
+
+        .cta h2 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            color: #ff6b35;
+        }
+
+        .cta p {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 18px;
+        }
+
+        /* Footer */
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        /* Mobile */
+        @media(max-width:768px) {
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                gap: 40px;
+            }
+
+            .hero-text h1 {
+                font-size: 40px;
+            }
+
+            nav {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">🐾 PawPaw</div>
+
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+
+        <a href="#" class="btn">Book Now</a>
+
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-text">
+            <h1>Because Every Paw Deserves Love</h1>
+
+            <p>
+                Professional pet grooming, walking, veterinary support,
+                and daycare services. We treat your pets like family and
+                ensure they receive the best care possible.
+            </p>
+
+            <a href="#" class="btn">Get Started</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=700" alt="Pet Care">
+        </div>
+
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+
+        <h2>Our Services</h2>
+
+        <div class="service-boxes">
+
+            <div class="box">
+
+                <img src="https://images.unsplash.com/photo-1507146426996-ef05306b995a?w=700" alt="Dog Walking">
+
+                <div class="box-content">
+                    <h3>🐕 Pet Walking</h3>
+                    <p>Daily exercise and outdoor fun for your furry friends.</p>
+                </div>
+
+            </div>
+
+            <div class="box">
+
+                <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?w=700" alt="Pet Grooming">
+
+                <div class="box-content">
+                    <h3>✂ Grooming</h3>
+                    <p>Professional grooming to keep pets healthy and happy.</p>
+                </div>
+
+            </div>
+
+            <div class="box">
+
+                <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=700" alt="Vet Support">
+
+                <div class="box-content">
+                    <h3>🏥 Vet Support</h3>
+                    <p>Trusted veterinary consultations and health checkups.</p>
+                </div>
+
+            </div>
+
+            <div class="box">
+
+                <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=700" alt="Pet Boarding">
+
+                <div class="box-content">
+                    <h3>🏠 Pet Boarding</h3>
+                    <p>Safe and comfortable temporary homes for your pets.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+
+        <h2>Why Choose Us?</h2>
+
+        <p>
+            We provide reliable, affordable, and loving care for pets of
+            all breeds and sizes. Our experienced team ensures your pets
+            receive the attention, comfort, and care they deserve.
+            Your pet's happiness and safety are always our top priority.
+        </p>
+
+    </section>
+
+    <!-- Call To Action -->
+    <section class="cta">
+
+        <h2>Ready to Give Your Pet the Best Care?</h2>
+
+        <p>
+            Book an appointment today and let us take care of your beloved companion.
+        </p>
+
+        <a href="#" class="btn">Book Appointment</a>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p><strong>PawPaw Pet Care Service</strong></p>
+        <p>📧 pawpaw@gmail.com</p>
+        <p>📞 +91 9876543210</p>
+        <p>© 2026 PawPaw. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>
